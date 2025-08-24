@@ -1,0 +1,3 @@
+Welcome to the S3-Bucket-Hosted-Static-Website-Lab wiki!
+
+[project_docs.pdf](https://github.com/user-attachments/files/21954671/project_docs.pdf)
